@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="foo">Clique neste elemento.</p>
+
+<script>
+    var p = document.getElementById("foo"); // Encontre o elemento de parágrado na página
+    p.onclick = mostrarAlerta; // Adicione a função de onclick ao elemento
+    
+    function mostrarAlerta(event) {
+        alert("Evento do onclick acionado!");
+    }
+</script>
+</body>
+</html>
